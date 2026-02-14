@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\10a programirane\nazuben-masiv-05.02.-el-dnevnik\nazuben-masiv-05.02.-el-dnevnik\bin\Debug\nazuben-masiv-05.02.-el-dnevnik.exe.config
+C:\Users\Admin\Desktop\10a programirane\nazuben-masiv-05.02.-el-dnevnik\nazuben-masiv-05.02.-el-dnevnik\bin\Debug\nazuben-masiv-05.02.-el-dnevnik.exe
+C:\Users\Admin\Desktop\10a programirane\nazuben-masiv-05.02.-el-dnevnik\nazuben-masiv-05.02.-el-dnevnik\bin\Debug\nazuben-masiv-05.02.-el-dnevnik.pdb
+C:\Users\Admin\Desktop\10a programirane\nazuben-masiv-05.02.-el-dnevnik\nazuben-masiv-05.02.-el-dnevnik\obj\Debug\nazuben-masiv-05.02.-el-dnevnik.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\10a programirane\nazuben-masiv-05.02.-el-dnevnik\nazuben-masiv-05.02.-el-dnevnik\obj\Debug\nazuben-masiv-05.02.-el-dnevnik.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\10a programirane\nazuben-masiv-05.02.-el-dnevnik\nazuben-masiv-05.02.-el-dnevnik\obj\Debug\nazuben-masiv-05.02.-el-dnevnik.exe
+C:\Users\Admin\Desktop\10a programirane\nazuben-masiv-05.02.-el-dnevnik\nazuben-masiv-05.02.-el-dnevnik\obj\Debug\nazuben-masiv-05.02.-el-dnevnik.pdb
+C:\Users\Admin\Desktop\10a programirane\nazuben-masiv-05.02.-el-dnevnik\nazuben-masiv-05.02.-el-dnevnik\obj\Debug\nazuben-masiv-05.02.-el-dnevnik.exe.config

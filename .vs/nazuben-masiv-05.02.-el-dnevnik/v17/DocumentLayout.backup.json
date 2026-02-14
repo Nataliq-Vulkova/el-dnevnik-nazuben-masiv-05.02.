@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\10a programirane\\nazuben-masiv-05.02.-el-dnevnik\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD9B9655-0B2E-4FCF-8640-ACB6D7BF1F2E}|nazuben-masiv-05.02.-el-dnevnik\\nazuben-masiv-05.02.-el-dnevnik.csproj|c:\\users\\admin\\desktop\\10a programirane\\nazuben-masiv-05.02.-el-dnevnik\\nazuben-masiv-05.02.-el-dnevnik\\el-dnevnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD9B9655-0B2E-4FCF-8640-ACB6D7BF1F2E}|nazuben-masiv-05.02.-el-dnevnik\\nazuben-masiv-05.02.-el-dnevnik.csproj|solutionrelative:nazuben-masiv-05.02.-el-dnevnik\\el-dnevnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "el-dnevnik.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\10a programirane\\nazuben-masiv-05.02.-el-dnevnik\\nazuben-masiv-05.02.-el-dnevnik\\el-dnevnik.cs",
+              "RelativeDocumentMoniker": "nazuben-masiv-05.02.-el-dnevnik\\el-dnevnik.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\10a programirane\\nazuben-masiv-05.02.-el-dnevnik\\nazuben-masiv-05.02.-el-dnevnik\\el-dnevnik.cs",
+              "RelativeToolTip": "nazuben-masiv-05.02.-el-dnevnik\\el-dnevnik.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAowIUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T10:38:39.97Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
